@@ -92,14 +92,14 @@ Database session management via SQLAlchemy
 Frontend Repository:
 git@github.com:Nandhini052001/event_management_FE.git
 
-** API Endpoints**
+**API Endpoints**
 User Management
 
 POST /events/user – Create a new user for login purposes
 
 POST /events/login – Login and receive authentication token (if implemented)
 
-** Event Management**
+**Event Management**
 
 POST /events/ – Create a new event
 
