@@ -88,6 +88,27 @@ Schema validation with Pydantic
 Database session management via SQLAlchemy
 
 
+**Related Projects**
+Frontend Repository:
+git@github.com:Nandhini052001/event_management_FE.git
 
-📎 Related Projects
-Frontend Repository
+** API Endpoints**
+User Management
+
+POST /events/user – Create a new user for login purposes
+
+POST /events/login – Login and receive authentication token (if implemented)
+
+** Event Management**
+
+POST /events/ – Create a new event
+
+GET /events/ – Get all events
+
+**Attendee Registration**
+
+POST /events/{event_id}/register – Register an attendee to an event (by event ID)
+
+POST /events/{event_id}/attendee – Get all attendees of a specific event
+
+POST /events/attendee – Get all attendees across all events
